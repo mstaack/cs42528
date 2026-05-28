@@ -1,0 +1,21 @@
+[package]
+name = "cs42528"
+version = "0.1.0"
+edition = "2021"
+description = "no_std driver for the Cirrus Logic CS42528 114 dB 192 kHz 8-channel audio CODEC with S/PDIF receiver (I2C control port)"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/mstaack/cs42528"
+readme = "README.md"
+keywords = ["cs42528", "codec", "no_std", "audio", "embedded-hal"]
+categories = ["embedded", "no-std", "hardware-support"]
+
+[dependencies]
+embedded-hal = "1.0"
+defmt = { version = "0.3", optional = true }
+
+[dev-dependencies]
+embedded-hal-mock = { version = "0.11", default-features = false, features = ["eh1"] }
+
+[features]
+default = []
+defmt = ["dep:defmt"]
